@@ -1,0 +1,15 @@
+header {
+  background-color: lightblue;
+  color: black;
+  text-align: center;
+  padding: 20px;
+}
+p {
+  text-align: center;
+}
+footer {
+  background-color: lightgray;
+  color: blue;
+  text-align: center;
+  padding: 20px;
+}
