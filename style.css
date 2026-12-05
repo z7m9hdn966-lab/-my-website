@@ -1,30 +1,19 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<title>محاضرة الوسائط</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<h1>محاضرة الوسائط</h1>
-
-<h2>صورة الأسد</h2>
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg" width="300">
-
-<h2>صوت المطر</h2>
-<audio controls>
-  <source src="https://www.soundjay.com/nature/rain-01.mp3" type="audio/mpeg">
-</audio>
-
-<h2>صوت الأسد</h2>
-<audio controls>
-  <source src="https://www.soundjay.com/animal/lion-roar-01.mp3" type="audio/mpeg">
-</audio>
-
-<h2>الفيديو بدون موسيقى</h2>
-<video width="200" height="200" controls muted>
-  <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
-</video>
-
-</body>
-</html>
+body {
+  background-color: lightskyblue;
+  text-align: center;
+}
+h1 {
+  color: purple;
+  font-size: 45px;
+}
+h2 {
+  color: purple;
+  font-size: 28px;
+  background-color: lightyellow;
+}
+img {
+  border: 3px solid purple;
+}
+video {
+  border: 3px solid purple;
+}
