@@ -1,63 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;500;700&display=swap');
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 body {
-  font-family: 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
-  background-color: #FFF8F0;
-  color: #333;
-  line-height: 1.7;
+  background-color: lightskyblue;
 }
 
-h1, h2, h3 {
-  font-family: 'Cairo', 'Tajawal', sans-serif;
-  font-weight: 800;
-  letter-spacing: 0.3px;
-}
-
-header {
-  background: linear-gradient(135deg, #FF9A8B, #FF6A88, #FF9A8B);
-  color: white;
+h1 {
+  color: purple;
+  font-size: 45px;
   text-align: center;
-  padding: 35px 15px 25px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
 }
 
-header h1 {
-  font-size: 32px;
-  margin-bottom: 5px;
+p {
+  color: purple;
+  text-align: center;
+  font-size: 22px;
+  background-color: lightyellow;
 }
-
-header p {
-  opacity: 0.9;
-  margin-bottom: 15px;
-}
-
-nav {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  background: rgba(255,255,255,0.22);
-  padding: 8px 18px;
-  border-radius: 20px;
-  font-weight: bold;
-  font-size: 14px;
-  font-family: 'Cairo', sans-serif;
-}
-
-nav a:hover {
-  background: white;
-  color: #FF6A88;
-}
-
-main {
